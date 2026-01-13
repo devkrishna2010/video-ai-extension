@@ -1,0 +1,32 @@
+{
+   "action": {
+      "default_icon": {
+         "128": "resources/img/icon.png",
+         "16": "resources/img/icon.png",
+         "48": "resources/img/icon.png"
+      },
+      "default_popup": "universal.html?mode=action&ui=popup",
+      "default_title": "__MSG_extension_title__"
+   },
+   "background": {
+      "service_worker": "background.js"
+   },
+   "default_locale": "en",
+   "description": "__MSG_extension_description__",
+   "externally_connectable": {
+      "matches": [ "*://*.vext.works/*" ]
+   },
+   "icons": {
+      "128": "resources/img/icon.png",
+      "16": "resources/img/icon.png",
+      "48": "resources/img/icon.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAwBHhJcP7AoEdmEH5KXbUEHnmYfhYXtwqntB35PVexnjD8Y9tabbUfObb07HgKebL0bgdJv8EDwNF6uKdys7Myk9swkTfYjruEB4kpEhUtbyEBdwN1+otPiAdffqKNmZlHEbhJfQ39QmQDQcSP77WYRSoQIG0wGoKEgScUSJXU3X25bqjtYcsOin4sUrtvW3kOT1pDKn0kyNFzsRH5HrOKwkHz+0uKRt7ApqmyYkZ6bN+2wMyFa/kzRWhpfISOwpZ38EDpZhn6ovt4YJobHh74amXsnfpLu197bQk5RtOjag5UaqEaXaWIvxz3oa06tNKYhw8Z7gogAosY1JOMUvKCQIDAQAB",
+   "manifest_version": 3,
+   "name": "__MSG_extension_name__",
+   "optional_host_permissions": [ "chrome://webrtc-internals/*", "https://*.patreon.com/*" ],
+   "optional_permissions": [ "identity", "scripting", "nativeMessaging", "tabCapture" ],
+   "permissions": [ "activeTab", "contextMenus", "sidePanel", "storage", "tabs", "tts", "unlimitedStorage" ],
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "4.1.7"
+}
